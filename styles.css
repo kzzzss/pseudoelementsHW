@@ -1,0 +1,58 @@
+/**Задание 1 бефор контент идет до азца изменил цвет и шрфит**/
+.paragraph1::before {
+    content: "до абзаца ";
+    color: blue;
+    font-size: 1.5em;
+}
+
+.paragraph2::before {
+    content: "до абзаца ";
+    color: rgb(26, 204, 13);
+    font-size: 20px;
+}
+
+/**Задание 2 афтер иконки и символы идут после заголовки так же изменил цвет и шрфит**/
+h1::after {
+    content: " ❤";
+    color:rgb(26, 204, 13)
+}
+
+h2::after {
+    content: " →";
+    color: blueviolet;
+    font-size: 2em;
+}
+
+/**Задание 3 афтер+бефор символы идут после и до контента внутри блока**/
+.cl3 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.block1,
+.block2 {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    text-align: center;
+}
+.block1::before {
+    content: "【";
+    margin-right: 5px;
+}
+
+.block1::after {
+    content: "】";
+    margin-left: 5px;
+}
+
+.block2::before {
+    content: "«";
+    margin-right: 5px;
+}
+
+.block2::after {
+    content: "»";
+    margin-left: 5px;
+}
